@@ -1,6 +1,4 @@
-/*--------------------------------------------------------------
-Typography
---------------------------------------------------------------*/
+/*Typography*/
 
 body,button,input,select,textarea {
     font-family: "Source Sans Pro", Helvetica, sans-serif;
@@ -82,9 +80,8 @@ big {
 	font-size: 125%;
 }
  
-/*--------------------------------------------------------------
-Layout
---------------------------------------------------------------*/
+/*Layout*/
+
 body {
     margin: 0;
     padding: 0;
@@ -165,4 +162,69 @@ body {
 #reset:hover {
     color: white;
     background-color: #E95D0F;
+}
+
+/* border color changes with the state of the test */
+.test-wrapper {
+    border-color: grey;
+    transition: border-color 0.15s ease;
+}
+
+.test-wrapper.typing {
+    border-color: #1E6FD9;   /* blue: typing correctly */
+}
+
+.test-wrapper.error {
+    border-color: #E8442E;   /* red-orange: typo */
+}
+
+.test-wrapper.complete {
+    border-color: #2E9E4F;   /* green: finished */
+}
+
+.test-wrapper textarea:focus {
+    outline: none;
+}
+
+.stats {
+    display: flex;
+    gap: 2em;
+    margin-top: 1em;
+}
+
+.stat-value {
+    display: block;
+    font-size: 2em;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.stat-label {
+    color: #555;
+}
+
+.scores {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 2px solid #ededed;
+}
+
+.scores h2 {
+    margin: 0 0 .5em;
+    font-size: 1.3em;
+}
+
+#score-list {
+    margin: 0;
+    padding-left: 1.5em;
+}
+
+#score-list li {
+    margin-bottom: .4em;
+}
+
+#score-list .empty {
+    list-style: none;
+    margin-left: -1.5em;
+    color: #555;
 }
